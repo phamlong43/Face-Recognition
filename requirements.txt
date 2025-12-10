@@ -1,0 +1,12 @@
+setuptools
+cmake
+dlib
+face_recognition
+opencv-python
+numpy 
+dill # pickle wrapper
+pickle5
+imutils
+pytz
+firebase_admin
+
